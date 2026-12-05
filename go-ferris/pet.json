@@ -1,0 +1,6 @@
+{
+  "id": "go-ferris",
+  "displayName": "GoFerris",
+  "description": "一只青蓝色的螃蟹，长着 Go 吉祥物的大眼睛和门牙。",
+  "spritesheetPath": "spritesheet.webp"
+}
